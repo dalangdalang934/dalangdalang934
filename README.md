@@ -4,9 +4,9 @@ Independent builder maintaining **[HoldWins](https://holdwins.com/)** ([English]
 
 ### Open-Source Crypto Libraries (MIT, Zero Dependencies)
 
-- **[perp-futures-calc](https://github.com/dalangdalang934/perp-futures-calc)** — USDⓈ-M perpetual futures PnL, ROE%, break-even, and isolated/tiered liquidation price math → [Live Calculator](https://holdwins.com/en/futures-calculator/)
-- **[hyperliquid-position-csv](https://github.com/dalangdalang934/hyperliquid-position-csv)** — Reconstruct flat-to-flat perpetual position cycles from raw Hyperliquid `userFills` with exact `BigInt` math → [Whale Tracker](https://holdwins.com/en/hyperliquid-tracker/)
-- **[crypto-volume-profile](https://github.com/dalangdalang934/crypto-volume-profile)** — OHLCV Volume Profile (VPVR), POC, 70% Value Area, and decayed cost-basis chip distribution → [Live Visualizer](https://holdwins.com/chip-distribution/)
+- **[perp-futures-calc](https://github.com/dalangdalang934/perp-futures-calc)** ([PyPI](https://pypi.org/project/perp-futures-calc/)) — USDⓈ-M perpetual futures PnL, ROE%, break-even, and isolated/tiered liquidation price math → [Live Calculator](https://holdwins.com/en/futures-calculator/)
+- **[hyperliquid-position-csv](https://github.com/dalangdalang934/hyperliquid-position-csv)** — Reconstruct flat-to-flat perpetual position cycles from raw Hyperliquid `userFills` with exact `Decimal` / `BigInt` math → [Whale Tracker](https://holdwins.com/en/hyperliquid-tracker/)
+- **[crypto-volume-profile](https://github.com/dalangdalang934/crypto-volume-profile)** — OHLCV Volume Profile (VPVR), POC, 70% Value Area, and decayed cost-basis chip distribution → [Volume Profile (EN)](https://holdwins.com/en/chip-distribution/) · [中文版](https://holdwins.com/chip-distribution/)
 - **[ohlc-bar-matching-engine](https://github.com/dalangdalang934/ohlc-bar-matching-engine)** — ~100 LOC deterministic intrabar OHLC replay & matching engine → [Kline Trainer](https://holdwins.com/en/kline/)
 - **[bstocks-symbol-map](https://github.com/dalangdalang934/bstocks-symbol-map)** — 105 tokenized US equities (`bStocks`) ↔ US stock tickers ↔ perpetual symbols dataset → [Symbol Lookup](https://holdwins.com/en/stock-lookup/)
 
