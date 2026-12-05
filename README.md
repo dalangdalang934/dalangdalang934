@@ -2,7 +2,9 @@
 
 Independent builder maintaining **[HoldWins](https://holdwins.com/)** ([English](https://holdwins.com/en/)) — open crypto market tools, multi-fiat spot converters, Hyperliquid whale analytics, candlestick replay trainers, and multilingual exchange guides.
 
-### Open-Source Crypto Libraries (Python · Go · JavaScript — MIT, Zero Dependencies)
+### Open-Source Crypto Tools & Libraries (Python · Go · JavaScript — MIT)
+
+- **[Freedom Trader](https://github.com/dalangdalang934/freedomtrader)** — Zero-fee BSC + Solana Chrome side-panel trading terminal (Pump.fun, PumpSwap, Four.meme, Flap, PancakeSwap, multi-wallet & Jito bundles) → [Chip Distribution](https://holdwins.com/chip-distribution/) · [Whale Tracker](https://holdwins.com/hyperliquid-tracker/)
 
 - **[crypto-fx-converter](https://github.com/dalangdalang934/crypto-fx-converter)** ([PyPI](https://pypi.org/project/crypto-fx-converter/) · [pkg.go.dev](https://pkg.go.dev/github.com/dalangdalang934/crypto-fx-converter)) — Multi-fiat crypto valuation (`USD`, `EUR`, `GBP`, `CNY`), P2P USDT FX spread bps & multi-chain withdrawal fees → [Live Converter (EN)](https://holdwins.com/en/crypto-price/) · [USDT 汇率](https://holdwins.com/crypto-price/usdt/)
 - **[perp-futures-calc](https://github.com/dalangdalang934/perp-futures-calc)** ([PyPI](https://pypi.org/project/perp-futures-calc/) · [pkg.go.dev](https://pkg.go.dev/github.com/dalangdalang934/perp-futures-calc)) — USDⓈ-M perpetual futures PnL, ROE%, break-even, and isolated/tiered liquidation price math → [Live Calculator](https://holdwins.com/en/futures-calculator/)
