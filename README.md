@@ -2,7 +2,9 @@
 
 Independent builder maintaining **[HoldWins](https://holdwins.com/)** ([English](https://holdwins.com/en/)) — open crypto market tools, Hyperliquid whale analytics, candlestick replay trainers, and multilingual exchange guides.
 
-### Open-Source Crypto Libraries (MIT, Zero Dependencies)
+### Open-Source Crypto Tools & Libraries (MIT)
+
+- **[Freedom Trader](https://github.com/dalangdalang934/freedomtrader)** — Zero-fee BSC + Solana Chrome side-panel trading terminal (Pump.fun, PumpSwap, Four.meme, Flap, PancakeSwap, multi-wallet & Jito bundles) → [Chip Distribution](https://holdwins.com/chip-distribution/) · [Whale Tracker](https://holdwins.com/hyperliquid-tracker/)
 
 - **[perp-futures-calc](https://github.com/dalangdalang934/perp-futures-calc)** ([PyPI](https://pypi.org/project/perp-futures-calc/)) — USDⓈ-M perpetual futures PnL, ROE%, break-even, and isolated/tiered liquidation price math → [Live Calculator](https://holdwins.com/en/futures-calculator/)
 - **[hyperliquid-position-csv](https://github.com/dalangdalang934/hyperliquid-position-csv)** ([PyPI](https://pypi.org/project/hyperliquid-position-csv/)) — Reconstruct flat-to-flat perpetual position cycles from raw Hyperliquid `userFills` with exact `Decimal` / `BigInt` math → [Whale Tracker](https://holdwins.com/en/hyperliquid-tracker/)
