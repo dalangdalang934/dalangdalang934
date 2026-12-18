@@ -2,6 +2,16 @@
 
 Independent builder maintaining **[HoldWins](https://holdwins.com/)** ([English](https://holdwins.com/en/) · [繁體中文 TW/HK](https://holdwins.com/zh-tw/)) — open crypto market tools, multi-fiat spot converters, Hyperliquid whale analytics, candlestick replay trainers, and multilingual exchange guides.
 
+### Formally Verified Quant Finance in Anthropic Rattle & AnTT (`.rt` + CERN Zenodo DOIs)
+
+Tutorial & architecture guide: **[Anthropic Rattle & AnTT Verified Quant Finance Math (EN)](https://holdwins.com/en/guides/anthropic-rattle-antt-quant-finance/)** · **[中文实战教程](https://holdwins.com/guides/anthropic-rattle-antt-quant-finance/)**
+
+- **[rattle-finance](https://github.com/dalangdalang934/rattle-finance)** ([DOI: 10.5281/zenodo.25394559](https://doi.org/10.5281/zenodo.25394559)) — 12-command fixed-point cost basis, DCA target solver, fee break-even, SMA/EMA & drawdown → [Average-Down Calculator](https://holdwins.com/en/average-down-calculator/)
+- **[rattle-perps](https://github.com/dalangdalang934/rattle-perps)** ([DOI: 10.5281/zenodo.25394569](https://doi.org/10.5281/zenodo.25394569)) — USDⓈ-M perpetual margin, ROE% & liquidation kernel → [Futures Calculator](https://holdwins.com/en/futures-calculator/)
+- **[rattle-candles](https://github.com/dalangdalang934/rattle-candles)** ([DOI: 10.5281/zenodo.25394563](https://doi.org/10.5281/zenodo.25394563)) & **[rattle-vpvr](https://github.com/dalangdalang934/rattle-vpvr)** ([DOI: 10.5281/zenodo.25394577](https://doi.org/10.5281/zenodo.25394577)) — Epoch-aligned OHLCV & Volume Profile (`POC`/`VAH`/`VAL`) → [Kline Trainer](https://holdwins.com/en/kline/) · [Volume Profile](https://holdwins.com/en/chip-distribution/)
+- **[rattle-orderbook](https://github.com/dalangdalang934/rattle-orderbook)** ([DOI: 10.5281/zenodo.25394567](https://doi.org/10.5281/zenodo.25394567)), **[rattle-amm](https://github.com/dalangdalang934/rattle-amm)** ([DOI: 10.5281/zenodo.25394573](https://doi.org/10.5281/zenodo.25394573)) & **[rattle-funding](https://github.com/dalangdalang934/rattle-funding)** ([DOI: 10.5281/zenodo.25394575](https://doi.org/10.5281/zenodo.25394575)) — L2 VWAP slippage, `x·y=k` AMM & 8h funding clamp → [Market Monitor](https://holdwins.com/en/market-intel/)
+- **[rattle-cycles](https://github.com/dalangdalang934/rattle-cycles)** ([DOI: 10.5281/zenodo.25394585](https://doi.org/10.5281/zenodo.25394585)), **[rattle-fx](https://github.com/dalangdalang934/rattle-fx)** ([DOI: 10.5281/zenodo.25394580](https://doi.org/10.5281/zenodo.25394580)) & **[rattle-base32](https://github.com/dalangdalang934/rattle-base32)** ([DOI: 10.5281/zenodo.25394589](https://doi.org/10.5281/zenodo.25394589)) — Flat-to-flat position flips, FX cross-rate bps & RFC-6238 TOTP truncation → [Whale Radar](https://holdwins.com/en/hyperliquid-tracker/) · [FX Converter](https://holdwins.com/en/fx/) · [Local 2FA](https://holdwins.com/en/2fa/)
+
 ### Open-Source Crypto Tools & Libraries (Python · Go · JavaScript — MIT)
 
 - **[Freedom Trader](https://github.com/dalangdalang934/freedomtrader)** — Zero-fee BSC + Solana Chrome side-panel trading terminal (Pump.fun, PumpSwap, Four.meme, Flap, PancakeSwap, multi-wallet & Jito bundles) → [Chip Distribution](https://holdwins.com/chip-distribution/) · [Whale Tracker](https://holdwins.com/hyperliquid-tracker/)
